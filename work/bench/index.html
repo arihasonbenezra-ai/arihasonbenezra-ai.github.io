@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Bench case study · Ari Benezra</title>
+  <meta name="description" content="The Bench is a fan-first football app for iPhone that I designed and built: live scores and alerts, predictions, match-day chat, transfer news and a goal-threat model I trained myself. Live on the App Store.">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:title" content="The Bench, a football app by Ari Benezra">
+  <meta property="og:description" content="Live scores, predictions, match-day chat and a goal-threat model trained on the app's own data. Live on the App Store.">
+  <meta property="og:url" content="https://aribenezra.com/work/bench/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://aribenezra.com/images/bench-live-760.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/home.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="/" aria-label="Ari Benezra, home">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__name">Ari Benezra</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="/">Home</a>
+        <a class="nav__link" href="/work/" aria-current="page">Projects</a>
+        <a class="nav__link" href="/#journey">Journey</a>
+        <a class="nav__link" href="/about/">About</a>
+      </nav>
+      <a class="btn btn--primary btn--sm" href="https://www.linkedin.com/in/aribenezra347/" target="_blank" rel="noopener" data-link="linkedin">
+        Let&rsquo;s connect
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Intro -->
+    <section class="wrap cs-intro">
+      <a class="text-link cs-back" href="/work/">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg>
+        All projects
+      </a>
+      <div class="cs-title reveal">
+        <img src="/images/bench-icon-132.png" width="64" height="64" alt="" class="cs-title__mark">
+        <div>
+          <p class="eyebrow">Case study &middot; iOS app</p>
+          <h1>The Bench</h1>
+        </div>
+      </div>
+      <p class="cs-lede reveal reveal--d1">
+        A fan-first football app for iPhone. Live scores and alerts, score predictions, player picks,
+        match-day chat and transfer news across eight leagues, plus a model I trained to predict who
+        scores next. I designed and built all of it, from the app and its Lock Screen widgets to the
+        backend and the machine learning, and it&rsquo;s live on the App Store.
+      </p>
+      <dl class="cs-facts reveal reveal--d2">
+        <div><dt>Role</dt><dd>Product, design and build</dd></div>
+        <div><dt>Status</dt><dd>Live on the App Store</dd></div>
+        <div><dt>Stack</dt><dd>React Native, TypeScript, Supabase, Swift, Python</dd></div>
+        <div><dt>Scale</dt><dd>About 51k lines, 23 backend functions</dd></div>
+      </dl>
+    </section>
+
+    <!-- Hero: App Store screens -->
+    <section class="wrap" aria-label="Screenshots">
+      <div class="cs-phones reveal">
+        <figure>
+          <img src="/images/bench-teams-420.jpg" srcset="/images/bench-teams-420.jpg 420w, /images/bench-teams-760.jpg 760w"
+               sizes="(max-width: 640px) 60vw, (max-width: 900px) 36vw, 210px" width="760" height="1651"
+               alt="The Pitch: a followed team's live match at 1-0, with a goal alert, a momentum bar and a disallowed-goal notice" fetchpriority="high" decoding="async">
+          <figcaption><strong>The Pitch.</strong> Your clubs and country on one screen.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/bench-live-420.jpg" srcset="/images/bench-live-420.jpg 420w, /images/bench-live-760.jpg 760w"
+               sizes="(max-width: 640px) 60vw, (max-width: 900px) 36vw, 210px" width="760" height="1651"
+               alt="A list of live matches across leagues, each with its score, minute and a chat room" decoding="async">
+          <figcaption><strong>Live.</strong> Every match in play, with alerts the moment things happen.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/bench-predict-420.jpg" srcset="/images/bench-predict-420.jpg 420w, /images/bench-predict-760.jpg 760w"
+               sizes="(max-width: 640px) 60vw, (max-width: 900px) 36vw, 210px" width="760" height="1651"
+               alt="Call the Score: pick a scoreline with the betting market's odds shown, plus a five-question match quiz" loading="lazy" decoding="async">
+          <figcaption><strong>Predict.</strong> Call the score, pick three players, take the quiz.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/bench-chat-420.jpg" srcset="/images/bench-chat-420.jpg 420w, /images/bench-chat-760.jpg 760w"
+               sizes="(max-width: 640px) 60vw, (max-width: 900px) 36vw, 210px" width="760" height="1651"
+               alt="A match chat room where fans pick Home, Away or Neutral, with live red and yellow card events" loading="lazy" decoding="async">
+          <figcaption><strong>The Terrace.</strong> A chat room for every match. Pick your side.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/bench-table-420.jpg" srcset="/images/bench-table-420.jpg 420w, /images/bench-table-760.jpg 760w"
+               sizes="(max-width: 640px) 60vw, (max-width: 900px) 36vw, 210px" width="760" height="1651"
+               alt="A league table with cup, playoff and relegation places colour-coded" loading="lazy" decoding="async">
+          <figcaption><strong>The Table.</strong> Standings with every zone colour-coded.</figcaption>
+        </figure>
+      </div>
+      <p class="cs-note">The App Store screens show clubs as three-letter codes, which keeps them clear of club and league trademarks.</p>
+    </section>
+
+    <!-- Problem -->
+    <section class="wrap section cs-split">
+      <h2 class="h2 reveal">The problem</h2>
+      <div class="prose reveal reveal--d1">
+        <p>On match day most fans juggle three apps: one for the score, one for the news and a group chat to argue in. Score apps tell you what happened. None of them give you a reason to stay for the whole ninety minutes.</p>
+        <p>I wanted one app built around your teams: fast alerts, something to play for in every match, and a place to talk it through with other fans, all backed by real data rather than guesswork.</p>
+      </div>
+    </section>
+
+    <!-- What it does -->
+    <section class="wrap section">
+      <h2 class="h2 reveal">What it does</h2>
+      <ul class="cs-features">
+        <li class="reveal"><h3>Your teams first</h3><p>Pick two clubs and a country. The Pitch shows each one&rsquo;s live, next or last match with a countdown, score and minute.</p></li>
+        <li class="reveal reveal--d1"><h3>Alerts in seconds</h3><p>Goals, red cards, penalties and VAR calls arrive as push alerts, with kick-off, half-time and full-time too.</p></li>
+        <li class="reveal reveal--d2"><h3>Lock Screen and widgets</h3><p>A Live Activity keeps the score on the Lock Screen and Dynamic Island, and a Home Screen widget shows the next fixture.</p></li>
+        <li class="reveal reveal--d3"><h3>Predictions and Pick 3</h3><p>Call the score before kick-off, then pick three players from the confirmed line-up and score their match ratings.</p></li>
+        <li class="reveal"><h3>Quiz and Man of the Match</h3><p>Five AI-written questions before every match, and a Man of the Match vote that opens at the 60th minute.</p></li>
+        <li class="reveal reveal--d1"><h3>The Terrace</h3><p>A chat room for every match. Choose home, away or neutral: anyone can read every room, but you post with your side.</p></li>
+        <li class="reveal reveal--d2"><h3>The Tunnel</h3><p>News from eight feeds, a transfer tracker with a rumour meter, and a Fit Check on whether a signing suits the new club&rsquo;s style.</p></li>
+        <li class="reveal reveal--d3"><h3>Points and streaks</h3><p>Points for correct results, exact scores, picks, votes, quizzes and daily visits, with a leaderboard of the top fifty.</p></li>
+      </ul>
+    </section>
+
+    <!-- Spotlight: goal threat -->
+    <section class="wrap section">
+      <div class="cs-spot reveal">
+        <div class="cs-spot__copy">
+          <p class="kicker">The big one</p>
+          <h2 class="h2">It predicts the next goal</h2>
+          <p>During a live match, every team gets a goal threat: the chance it scores in the next ten minutes, with two plain-English reasons, like &ldquo;Pressure building&rdquo; or &ldquo;Chasing the game&rdquo;. The Live Now list is sorted by it, so the match most likely to produce a goal is always on top.</p>
+          <p>It isn&rsquo;t a language model guessing. It&rsquo;s a machine-learning model I trained on data the app recorded itself, and it&rsquo;s honest about what it knows: across held-out matches, &ldquo;hot&rdquo; spells produced a goal 27% of the time, against 11% for quiet ones.</p>
+        </div>
+        <ol class="cs-steps">
+          <li><span>1</span><div><h3>Record every minute</h3><p>The live sync saves a snapshot of each match every minute: 71,004 snapshots from 833 matches.</p></div></li>
+          <li><span>2</span><div><h3>Train it in Python</h3><p>A gradient-boosted model with 150 trees and 88 features, tested match by match so it never sees the game it&rsquo;s graded on.</p></div></li>
+          <li><span>3</span><div><h3>Run it live, explain it</h3><p>The trees are exported and run in the backend, checked against Python on 500 test cases. The reasons come from the trees themselves, not from an AI writing them.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Data -->
+    <section class="wrap section">
+      <div class="cs-split">
+        <h2 class="h2 reveal">Where the data comes from</h2>
+        <div class="prose reveal reveal--d1">
+          <p>Scores, events, line-ups, stats, standings and odds come from a paid football data API with a fixed daily request budget. My first version checked every live match in the world each minute and used more than three times that budget, most of it on games nobody in the app followed.</p>
+          <p>Now the backend only asks about matches the app tracks, inside a window around kick-off, and fetches them by ID in batches. Heavy updates like fixtures and standings run every six hours. Line-ups are fetched once, because they don&rsquo;t change after kick-off, and league tables are worked out from the app&rsquo;s own results at full time for free.</p>
+        </div>
+      </div>
+
+      <div class="cs-pipe reveal">
+        <p class="kicker">Example: how a goal reaches your Lock Screen</p>
+        <ol>
+          <li><span>1</span><h3>Check every 15 seconds</h3><p>The sync looks at matches that are live, just finished or about to start, and nothing else.</p></li>
+          <li><span>2</span><h3>Claim it once</h3><p>A database lock stops two syncs overlapping, and each alert is claimed before it&rsquo;s sent, so one red card means one push.</p></li>
+          <li><span>3</span><h3>Send it</h3><p>Alerts go to fans who follow either club and have that alert turned on. Lock Screen scores go straight to Apple&rsquo;s push service.</p></li>
+          <li><span>4</span><h3>Show it</h3><p>The open app updates in real time and checks again every 10 seconds, just under the backend&rsquo;s 15-second beat.</p></li>
+        </ol>
+      </div>
+
+      <ul class="cs-apis">
+        <li class="reveal"><h3>Football data</h3><p>Scores, events, line-ups, player and team stats, standings, odds, injuries and squads</p></li>
+        <li class="reveal"><h3>News feeds</h3><p>Eight football news feeds for The Tunnel and the transfer tracker</p></li>
+        <li class="reveal"><h3>Small AI model</h3><p>Sorting news, reading transfer rumours, writing quizzes and moderating chat</p></li>
+        <li class="reveal"><h3>Apple push</h3><p>Live score updates on the Lock Screen and Dynamic Island</p></li>
+        <li class="reveal"><h3>App push service</h3><p>Goal, card and match-day alerts, sent in batches</p></li>
+        <li class="reveal"><h3>Database &amp; realtime</h3><p>Matches, picks, points and chat, with live updates to the app</p></li>
+        <li class="reveal"><h3>Background jobs</h3><p>Scheduled syncs for live scores, news, transfers and reminders</p></li>
+        <li class="reveal"><h3>Crash reporting</h3><p>Crashes and user feedback from real devices</p></li>
+        <li class="reveal"><h3>Product analytics</h3><p>Onboarding, predictions and chat, to see what fans actually use</p></li>
+        <li class="reveal"><h3>Calendar feed</h3><p>A subscribable calendar of every fixture for your team</p></li>
+      </ul>
+    </section>
+
+    <section class="wrap section cs-split">
+      <h2 class="h2 reveal">How it&rsquo;s built</h2>
+      <ol class="cs-points">
+        <li class="reveal"><h3>Points can&rsquo;t be faked</h3><p>Every point is awarded on the server, never by the app. Predictions lock at kick-off through a database rule, and settling a match is safe to run twice, so nobody is ever paid twice.</p></li>
+        <li class="reveal reveal--d1"><h3>AI only puts real numbers into words</h3><p>The quiz is written from verified facts in the database, and Fit Check uses the player&rsquo;s real per-90 stats against the club&rsquo;s style. News is sorted in one batched call per feed, which cut AI calls by roughly ten to twenty times.</p></li>
+        <li class="reveal reveal--d2"><h3>A second model rates players</h3><p>A Player Performance Index trained on 5,263 matches predicts the rating a stat line usually earns. It beats always guessing the average by 35% on matches it never saw.</p></li>
+        <li class="reveal reveal--d3"><h3>Native iOS where it matters</h3><p>The widget and Live Activity are written in Swift. Live Activity updates have a strict size limit, so club badges ship inside the widget instead of with each update.</p></li>
+        <li class="reveal"><h3>Real-world data is messy</h3><p>The score feed can lag the goal events, so alerts count goals from the events. Stalled matches are detected and closed out, and players&rsquo; legal names are mapped to the names fans know.</p></li>
+      </ol>
+    </section>
+
+    <!-- Next -->
+    <section class="wrap section">
+      <div class="next reveal">
+        <h2>Try it on match day</h2>
+        <p>The Bench is free on the App Store. Next up: inviting friends with a link to compare points, and weekly alerts timed to each fan&rsquo;s own time zone.</p>
+        <a class="btn btn--light" href="https://apps.apple.com/us/app/the-bench-fc/id6789898993" target="_blank" rel="noopener">
+          Get it on the App Store
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+        </a>
+        <p class="next__email">or visit <a href="https://thebenchfc.com" data-project="bench" target="_blank" rel="noopener">thebenchfc.com</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <span>&copy; 2026 Ari Benezra</span>
+      <div class="site-footer__links">
+        <a href="https://www.linkedin.com/in/aribenezra347/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.6c0-1.34-.02-3.06-1.9-3.06-1.9 0-2.2 1.45-2.2 2.96V21h-4V9Z"/></svg>
+        </a>
+        <a href="https://github.com/arihasonbenezra-ai" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        </a>
+        <a href="mailto:arib@senylabs.io?subject=Hello" data-mailto="Hello" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/site.js"></script>
+</body>
+</html>

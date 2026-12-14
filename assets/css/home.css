@@ -455,6 +455,8 @@ ul, ol { list-style: none; }
 .proj__copy .card__kind { margin: 0; }
 .proj__desc { margin-top: 12px; font-size: 16px; color: var(--ink-soft); max-width: 34em; }
 .proj__copy .btn { margin-top: 22px; }
+.proj__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.proj__actions .btn { margin-top: 0; }
 
 @media (max-width: 900px) {
   .proj { grid-template-columns: 1fr; }
@@ -542,4 +544,21 @@ ul, ol { list-style: none; }
   .cs-pipe ol { gap: 28px; }
   .cs-gallery { gap: 32px; }
   .cs-points { gap: 30px; }
+}
+
+/* Case study: a row of phone screenshots on a dark panel */
+.cs-phones { margin: 0; background: #0d100e; border-radius: 24px; padding: clamp(20px, 3vw, 36px); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 22px); box-shadow: var(--shadow); }
+.cs-phones figure { margin: 0; }
+.cs-phones img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.cs-phones figcaption { margin-top: 10px; font-size: 13px; line-height: 1.45; color: #b9c2bb; }
+.cs-phones figcaption strong { color: #fff; font-weight: 600; }
+.cs-note { margin-top: 12px; font-size: 13.5px; color: var(--muted); }
+@media (max-width: 900px) {
+  .cs-phones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .cs-phones::-webkit-scrollbar { display: none; }
+  .cs-phones figure { flex: 0 0 38%; scroll-snap-align: start; }
+}
+@media (max-width: 640px) {
+  .cs-phones { border-radius: 20px; padding: 22px; gap: 16px; }
+  .cs-phones figure { flex-basis: 66%; }
 }
