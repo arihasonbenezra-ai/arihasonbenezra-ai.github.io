@@ -155,7 +155,7 @@
       <div class="cs-split">
         <h2 class="h2 reveal">Where the data comes from</h2>
         <div class="prose reveal reveal--d1">
-          <p>Scores, events, line-ups, stats, standings and odds come from a paid football data API with a budget of 75,000 requests a day. The app never calls it directly: everything lands in the database first and reaches phones from there. On one heavy Sunday, with about seven matches live at once, the budget ran out before lunch. Tracing it showed a quarter of every 15-second cycle was going on line-ups that never change after kick-off.</p>
+          <p>Scores, events, line-ups, stats, standings and odds come from API-Football, on a paid plan with a budget of 75,000 requests a day. The app never calls it directly: everything lands in the database first and reaches phones from there. On one heavy Sunday, with about seven matches live at once, the budget ran out before lunch. Tracing it showed a quarter of every 15-second cycle was going on line-ups that never change after kick-off.</p>
           <p>Now line-ups are fetched once, and the backend only asks about matches the app tracks, inside a window around kick-off, fetched by ID in batches. Heavy updates like fixtures and standings run every six hours. League tables are worked out from the app&rsquo;s own results at full time, at no cost.</p>
         </div>
       </div>
@@ -171,16 +171,16 @@
       </div>
 
       <ul class="cs-apis">
-        <li class="reveal"><h3>Football data</h3><p>Scores, events, line-ups, player and team stats, standings, odds, injuries and squads</p></li>
-        <li class="reveal"><h3>News feeds</h3><p>Eight football news feeds for The Tunnel and the transfer tracker</p></li>
-        <li class="reveal"><h3>Small AI model</h3><p>Sorting news, reading transfer rumours, writing quizzes and moderating chat</p></li>
-        <li class="reveal"><h3>Apple push</h3><p>Live score updates on the Lock Screen and Dynamic Island</p></li>
-        <li class="reveal"><h3>App push service</h3><p>Goal, card and match-day alerts, sent in batches</p></li>
-        <li class="reveal"><h3>Database &amp; realtime</h3><p>Matches, picks, points and chat, with live updates to the app</p></li>
-        <li class="reveal"><h3>Background jobs</h3><p>Scheduled syncs for live scores, news, transfers and reminders</p></li>
-        <li class="reveal"><h3>Crash reporting</h3><p>Crashes and user feedback from real devices</p></li>
-        <li class="reveal"><h3>Product analytics</h3><p>Onboarding, predictions and chat, to see what fans actually use</p></li>
-        <li class="reveal"><h3>Calendar feed</h3><p>A subscribable calendar of every fixture for your team</p></li>
+        <li class="reveal"><h3>API-Football</h3><p>Scores, events, line-ups, player and team stats, standings, odds, injuries and squads</p></li>
+        <li class="reveal"><h3>RSS feeds</h3><p>Eight football feeds, including BBC Sport, the Guardian, Sky Sports and ESPN, for The Tunnel and the transfer tracker</p></li>
+        <li class="reveal"><h3>Gemini Flash-Lite</h3><p>Sorting news, reading transfer rumours, writing quizzes and moderating chat</p></li>
+        <li class="reveal"><h3>Apple Push (APNs)</h3><p>Live score updates on the Lock Screen and Dynamic Island</p></li>
+        <li class="reveal"><h3>Expo Push</h3><p>Goal, card and match-day alerts, sent in batches</p></li>
+        <li class="reveal"><h3>Supabase</h3><p>Matches, picks, points and chat, with live updates to the app</p></li>
+        <li class="reveal"><h3>pg_cron &amp; Edge Functions</h3><p>Scheduled syncs for live scores, news, transfers and reminders</p></li>
+        <li class="reveal"><h3>Sentry</h3><p>Crashes and user feedback from real devices</p></li>
+        <li class="reveal"><h3>PostHog</h3><p>Onboarding, predictions and chat, to see what fans actually use</p></li>
+        <li class="reveal"><h3>iCal feed</h3><p>A subscribable calendar of every fixture for your team</p></li>
       </ul>
     </section>
 
