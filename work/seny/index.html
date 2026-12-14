@@ -131,7 +131,7 @@
           <img class="cs-shot" src="/images/seny-travel-700.jpg" srcset="/images/seny-travel-700.jpg 700w, /images/seny-travel-1100.jpg 1100w"
                sizes="(max-width: 640px) 92vw, (max-width: 1080px) 46vw, 370px" width="1100" height="1375"
                alt="Seny's flight search: round trip or one way, airports, dates, cabin, travelers and a nonstop toggle" loading="lazy" decoding="async">
-          <figcaption><strong>Travel.</strong> Live flight search with real times and stops, straight from a flight API.</figcaption>
+          <figcaption><strong>Travel.</strong> Live flight search with real times and stops, straight from the Duffel API.</figcaption>
         </figure>
         <figure class="reveal reveal--d1">
           <img class="cs-shot" src="/images/seny-spanish-700.jpg" srcset="/images/seny-spanish-700.jpg 700w, /images/seny-spanish-1100.jpg 1100w"
@@ -155,7 +155,7 @@
           <img class="cs-shot" src="/images/seny-table-900.jpg" srcset="/images/seny-table-900.jpg 900w, /images/seny-table-1500.jpg 1500w"
                sizes="(max-width: 640px) 92vw, 560px" width="1500" height="844"
                alt="Seny's La Liga table with Barcelona highlighted in first place" loading="lazy" decoding="async">
-          <figcaption><strong>League table.</strong> Pulled from a football data API every hour, with Bar&ccedil;a pinned to the top.</figcaption>
+          <figcaption><strong>League table.</strong> Pulled from API-Football every hour, with Bar&ccedil;a pinned to the top.</figcaption>
         </figure>
       </div>
     </section>
@@ -173,7 +173,7 @@
       <div class="cs-pipe reveal">
         <p class="kicker">Example: how the match sheet gets built</p>
         <ol>
-          <li><span>1</span><h3>Ask the football API</h3><p>One call per Madrid calendar day returns every La Liga fixture, with scores, status and kickoff time.</p></li>
+          <li><span>1</span><h3>Ask API-Football</h3><p>One call per Madrid calendar day returns every La Liga fixture, with scores, status and kickoff time.</p></li>
           <li><span>2</span><h3>Shape the data</h3><p>The adapter pulls goals and assists from the match&rsquo;s event feed, plus formations and starting line-ups, into plain fields.</p></li>
           <li><span>3</span><h3>Cache it smartly</h3><p>Results are stored in Postgres and refreshed every 45 seconds while a game is live, every 15 minutes otherwise, and weekly once a day is over.</p></li>
           <li><span>4</span><h3>Show it</h3><p>The page reads the cache, pins Bar&ccedil;a to the top and converts kickoff times to my local time. Match-day pings come from the same data.</p></li>
@@ -181,16 +181,16 @@
       </div>
 
       <ul class="cs-apis">
-        <li class="reveal"><h3>Football data</h3><p>Scores, league table, goals, line-ups and match-day pings</p></li>
-        <li class="reveal"><h3>Flights</h3><p>Live flight offers with real times, stops and cabins</p></li>
-        <li class="reveal"><h3>Calendar &amp; email</h3><p>Today&rsquo;s schedule, inbox watches and email, with approval before sending</p></li>
-        <li class="reveal"><h3>Hosted browser</h3><p>A hosted browser for bookings on OpenTable and Resy</p></li>
-        <li class="reveal"><h3>Weather</h3><p>Weather at home, or wherever I&rsquo;m traveling</p></li>
-        <li class="reveal"><h3>Nutrition database</h3><p>Nutrition facts for logged meals</p></li>
-        <li class="reveal"><h3>Web research</h3><p>Product prices and hotel research for price watches</p></li>
-        <li class="reveal"><h3>News feeds</h3><p>World news and Bar&ccedil;a coverage for the home page</p></li>
-        <li class="reveal"><h3>Email delivery</h3><p>The morning briefing and urgent alerts by email</p></li>
-        <li class="reveal"><h3>Database</h3><p>Memory, conversation history and the shared data cache</p></li>
+        <li class="reveal"><h3>API-Football</h3><p>Scores, league table, goals, line-ups and match-day pings</p></li>
+        <li class="reveal"><h3>Duffel</h3><p>Live flight offers with real times, stops and cabins</p></li>
+        <li class="reveal"><h3>Google Calendar &amp; Gmail</h3><p>Today&rsquo;s schedule, inbox watches and email, with approval before sending</p></li>
+        <li class="reveal"><h3>Browserbase</h3><p>A hosted browser for bookings on OpenTable and Resy</p></li>
+        <li class="reveal"><h3>Open-Meteo</h3><p>Weather at home, or wherever I&rsquo;m traveling</p></li>
+        <li class="reveal"><h3>USDA FoodData Central</h3><p>Nutrition facts for logged meals</p></li>
+        <li class="reveal"><h3>Tavily</h3><p>Product prices and hotel research for price watches</p></li>
+        <li class="reveal"><h3>RSS feeds</h3><p>World news from the NYT and BBC, plus Bar&ccedil;a coverage, for the home page</p></li>
+        <li class="reveal"><h3>Resend</h3><p>The morning briefing and urgent alerts by email</p></li>
+        <li class="reveal"><h3>Postgres</h3><p>Memory, conversation history and the shared data cache</p></li>
       </ul>
     </section>
 
@@ -201,7 +201,7 @@
         <li class="reveal reveal--d1"><h3>Cheap to run</h3><p>Prompt caching and a per-message cost log keep it affordable: a follow-up message costs about a cent, a research question a few cents.</p></li>
         <li class="reveal reveal--d2"><h3>Asks before it acts</h3><p>Anything that books, pays, sends or can&rsquo;t be undone pauses for my approval. In the browser, those buttons are blocked from normal clicks and can only be pressed through a step that asks me first.</p></li>
         <li class="reveal reveal--d3"><h3>Websites can&rsquo;t give it orders</h3><p>Anything it reads on a web page, in a search result or in an email is treated as information, never as instructions, so a page can&rsquo;t talk it into doing something I didn&rsquo;t ask for.</p></li>
-        <li class="reveal"><h3>Trust over fluency</h3><p>Flight details come straight from a flight API, never from the model. Web prices are labelled as estimates. Automated tests and end-to-end evaluations catch regressions before they ship.</p></li>
+        <li class="reveal"><h3>Trust over fluency</h3><p>Flight details come straight from Duffel, never from the model. Web prices are labelled as estimates. Automated tests and end-to-end evaluations catch regressions before they ship.</p></li>
       </ol>
     </section>
 
