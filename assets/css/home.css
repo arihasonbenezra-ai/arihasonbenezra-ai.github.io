@@ -155,6 +155,9 @@ ul, ol { list-style: none; }
   padding: 14px 18px; border-radius: 14px;
   font-size: 14px; line-height: 1.45; font-weight: 500;
 }
+.hero__quote p { font: italic 500 17px/1.35 var(--serif); }
+.hero__quote cite { display: block; margin-top: 8px; font-style: normal; font-size: 12.5px; font-weight: 600; letter-spacing: .02em; color: var(--muted); }
+.hero__quote cite::before, .quote-card cite::before { content: "\2013\00a0"; }
 .hero__arrow { display: none; }
 .hero__spark { position: absolute; left: 0; bottom: 18%; width: 44px; color: var(--orange); }
 
@@ -329,6 +332,7 @@ ul, ol { list-style: none; }
   background: linear-gradient(rgba(20, 24, 21, .72), rgba(20, 24, 21, 0));
   color: #fff; font: italic 500 21px/1.25 var(--serif);
 }
+.quote-card cite { display: block; margin-top: 8px; font: normal 600 12.5px/1.3 var(--sans); letter-spacing: .02em; color: rgba(255,255,255,.85); }
 
 .now { display: grid; gap: 14px; }
 .now li { display: flex; align-items: center; gap: 12px; font-size: 14.5px; color: var(--ink-soft); }
