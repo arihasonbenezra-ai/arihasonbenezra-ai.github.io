@@ -388,7 +388,8 @@ ul, ol { list-style: none; }
 
 .cs-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .cs-gallery figure { margin: 0; }
-.cs-gallery .cs-wide { grid-column: span 2; }
+.cs-gallery .cs-wide { grid-column: 1 / -1; }
+.cs-gallery .cs-wide img { aspect-ratio: 2.4; object-fit: cover; object-position: top center; }
 .cs-gallery figcaption { margin-top: 12px; font-size: 14px; color: var(--ink-soft); }
 .cs-gallery figcaption strong { color: var(--ink); }
 
