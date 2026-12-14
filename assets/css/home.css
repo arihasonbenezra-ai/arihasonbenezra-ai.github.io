@@ -562,3 +562,5 @@ ul, ol { list-style: none; }
   .cs-phones { border-radius: 20px; padding: 22px; gap: 16px; }
   .cs-phones figure { flex-basis: 66%; }
 }
+
+.cs-gallery--top { align-items: start; }
