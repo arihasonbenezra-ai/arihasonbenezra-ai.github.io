@@ -61,7 +61,7 @@
       </div>
       <p class="cs-lede reveal reveal--d1">
         A personal assistant that actually does things. It has its own web browser, so it can
-        book a restaurant for me on OpenTable. It also searches real flights, watches prices,
+        book a restaurant for me on OpenTable or Resy. It also searches real flights, watches prices,
         sets reminders, remembers past conversations, tutors my Spanish and sends me a morning
         briefing. I designed and built it, and I use it every day.
       </p>
@@ -103,7 +103,7 @@
         <li class="reveal"><h3>Checks in first</h3><p>Reminders fire on the minute, a morning briefing lands each day, and trip nudges arrive as a flight gets close.</p></li>
         <li class="reveal reveal--d1"><h3>Spanish tutor</h3><p>Spaced-repetition vocab and a Barcelona phrasebook built from my class notes, organised by place: caf&eacute;, taxi, hotel.</p></li>
         <li class="reveal reveal--d2"><h3>Match day</h3><p>A live La Liga scoreboard and table with Bar&ccedil;a pinned to the top, match sheets, and a ping before kickoff.</p></li>
-        <li class="reveal reveal--d3"><h3>Python coach</h3><p>Short daily lessons that teach Python one idea at a time, with a quick quiz before each new concept.</p></li>
+        <li class="reveal reveal--d3"><h3>Python coach</h3><p>Short daily lessons with a built-in code editor, teaching one idea at a time with everyday recruiting tasks as examples.</p></li>
         <li class="reveal"><h3>Nutrition</h3><p>Logs meals, finds recipes and builds a weekly meal plan around my training schedule.</p></li>
       </ul>
     </section>
@@ -115,11 +115,11 @@
           <p class="kicker">The big one</p>
           <h2 class="h2">It has its own web browser</h2>
           <p>Most assistants stop at a link. Seny opens a real browser and works the site itself: it reads the page, clicks, types and fills in forms. Ask it for a table for two on Friday and it handles the booking end to end.</p>
-          <p>It uses a free built-in browser for everyday browsing, and switches to a hosted one for bookings, because sites like OpenTable block automated browsers.</p>
+          <p>It uses a free built-in browser for everyday browsing, and switches to a hosted one for bookings, because sites like OpenTable and Resy block automated browsers.</p>
         </div>
         <ol class="cs-steps">
           <li><span>1</span><div><h3>Settles the details with me</h3><p>Restaurant, date, time and party size, researched first.</p></div></li>
-          <li><span>2</span><div><h3>Works the booking site</h3><p>Opens OpenTable, picks the slot and fills in my details from what it already knows.</p></div></li>
+          <li><span>2</span><div><h3>Works the booking site</h3><p>Opens OpenTable or Resy, picks the slot and fills in my details from what it already knows.</p></div></li>
           <li><span>3</span><div><h3>Asks before it books</h3><p>The final &ldquo;Reserve&rdquo; button needs my OK. It only says &ldquo;booked&rdquo; once the confirmation page appears.</p></div></li>
         </ol>
       </div>
@@ -146,11 +146,17 @@
                alt="A match sheet for Malaga 0, Barcelona 6, with goalscorers, assists and both line-ups" loading="lazy" decoding="async">
           <figcaption><strong>Match sheet.</strong> Built from the match&rsquo;s goal events and line-ups, refreshed every 45 seconds while a game is live.</figcaption>
         </figure>
-        <figure class="cs-wide reveal">
+        <figure class="cs-half reveal">
+          <img class="cs-shot" src="/images/seny-python-900.jpg" srcset="/images/seny-python-900.jpg 900w, /images/seny-python-1500.jpg 1500w"
+               sizes="(max-width: 640px) 92vw, 560px" width="1500" height="844"
+               alt="A Seny Python lesson: the idea explained on the left, and a code editor with a Run button that runs in Seny's sandbox on the right" loading="lazy" decoding="async">
+          <figcaption><strong>Python coach.</strong> Hands-on lessons with a built-in editor that runs code in Seny&rsquo;s sandbox, using everyday recruiting tasks as examples.</figcaption>
+        </figure>
+        <figure class="cs-half reveal reveal--d1">
           <img class="cs-shot" src="/images/seny-table-900.jpg" srcset="/images/seny-table-900.jpg 900w, /images/seny-table-1500.jpg 1500w"
-               sizes="(max-width: 1240px) 92vw, 1144px" width="1500" height="937"
+               sizes="(max-width: 640px) 92vw, 560px" width="1500" height="844"
                alt="Seny's La Liga table with Barcelona highlighted in first place" loading="lazy" decoding="async">
-          <figcaption><strong>Match day.</strong> The live La Liga table, pulled from a football data API every hour, with Bar&ccedil;a pinned to the top.</figcaption>
+          <figcaption><strong>League table.</strong> Pulled from a football data API every hour, with Bar&ccedil;a pinned to the top.</figcaption>
         </figure>
       </div>
     </section>
@@ -179,7 +185,7 @@
         <li class="reveal"><h3>Football data</h3><p>Scores, league table, goals, line-ups and match-day pings</p></li>
         <li class="reveal"><h3>Flights</h3><p>Live flight offers with real times, stops and cabins</p></li>
         <li class="reveal"><h3>Calendar &amp; email</h3><p>Today&rsquo;s schedule, inbox watches and email, with approval before sending</p></li>
-        <li class="reveal"><h3>Hosted browser</h3><p>A hosted browser for bookings on sites like OpenTable</p></li>
+        <li class="reveal"><h3>Hosted browser</h3><p>A hosted browser for bookings on OpenTable and Resy</p></li>
         <li class="reveal"><h3>Weather</h3><p>Weather at home, or wherever I&rsquo;m traveling</p></li>
         <li class="reveal"><h3>Nutrition database</h3><p>Nutrition facts for logged meals</p></li>
         <li class="reveal"><h3>Web research</h3><p>Product prices and hotel research for price watches</p></li>
