@@ -124,7 +124,7 @@
       <h2 class="h2 reveal">What it does</h2>
       <ul class="cs-features">
         <li class="reveal"><h3>Your teams first</h3><p>Pick two clubs and a country. The Pitch shows each one&rsquo;s live, next or last match with a countdown, score and minute.</p></li>
-        <li class="reveal reveal--d1"><h3>Alerts in seconds</h3><p>Goals, red cards, penalties and VAR calls arrive as push alerts, with kick-off, half-time and full-time too.</p></li>
+        <li class="reveal reveal--d1"><h3>Alerts in seconds</h3><p>Goals, red cards, penalties and VAR calls as they happen, plus a heads-up the day before, the moment line-ups drop, and a Monday look at the week ahead.</p></li>
         <li class="reveal reveal--d2"><h3>Lock Screen and widgets</h3><p>A Live Activity keeps the score on the Lock Screen and Dynamic Island, and a Home Screen widget shows the next fixture.</p></li>
         <li class="reveal reveal--d3"><h3>Predictions and Pick 3</h3><p>Call the score before kick-off, then pick three players from the confirmed line-up and score their match ratings.</p></li>
         <li class="reveal"><h3>Quiz and Man of the Match</h3><p>Five AI-written questions before every match, and a Man of the Match vote that opens at the 60th minute.</p></li>
@@ -145,7 +145,7 @@
         </div>
         <ol class="cs-steps">
           <li><span>1</span><div><h3>Record every minute</h3><p>The live sync saves a snapshot of each match every minute: 71,004 snapshots from 833 matches.</p></div></li>
-          <li><span>2</span><div><h3>Train it in Python</h3><p>A gradient-boosted model with 150 trees and 88 features, tested match by match so it never sees the game it&rsquo;s graded on.</p></div></li>
+          <li><span>2</span><div><h3>Train it in Python</h3><p>A gradient-boosted model with 150 trees and 88 features: shots and shot quality, possession, the score, time since the last shot or goal, and pre-match odds as a measure of team strength. Tested match by match, so it never sees the game it&rsquo;s graded on.</p></div></li>
           <li><span>3</span><div><h3>Run it live, explain it</h3><p>The trees are exported and run in the backend, checked against Python on 500 test cases. The reasons come from the trees themselves, not from an AI writing them.</p></div></li>
         </ol>
       </div>
@@ -156,8 +156,8 @@
       <div class="cs-split">
         <h2 class="h2 reveal">Where the data comes from</h2>
         <div class="prose reveal reveal--d1">
-          <p>Scores, events, line-ups, stats, standings and odds come from a paid football data API with a fixed daily request budget. My first version checked every live match in the world each minute and used more than three times that budget, most of it on games nobody in the app followed.</p>
-          <p>Now the backend only asks about matches the app tracks, inside a window around kick-off, and fetches them by ID in batches. Heavy updates like fixtures and standings run every six hours. Line-ups are fetched once, because they don&rsquo;t change after kick-off, and league tables are worked out from the app&rsquo;s own results at full time for free.</p>
+          <p>Scores, events, line-ups, stats, standings and odds come from a paid football data API with a budget of 75,000 requests a day. The app never calls it directly: everything lands in the database first and reaches phones from there. On one heavy Sunday, with about seven matches live at once, the budget ran out before lunch. Tracing it showed a quarter of every 15-second cycle was going on line-ups that never change after kick-off.</p>
+          <p>Now line-ups are fetched once, and the backend only asks about matches the app tracks, inside a window around kick-off, fetched by ID in batches. Heavy updates like fixtures and standings run every six hours. League tables are worked out from the app&rsquo;s own results at full time, at no cost.</p>
         </div>
       </div>
 
@@ -188,11 +188,13 @@
     <section class="wrap section cs-split">
       <h2 class="h2 reveal">How it&rsquo;s built</h2>
       <ol class="cs-points">
-        <li class="reveal"><h3>Points can&rsquo;t be faked</h3><p>Every point is awarded on the server, never by the app. Predictions lock at kick-off through a database rule, and settling a match is safe to run twice, so nobody is ever paid twice.</p></li>
-        <li class="reveal reveal--d1"><h3>AI only puts real numbers into words</h3><p>The quiz is written from verified facts in the database, and Fit Check uses the player&rsquo;s real per-90 stats against the club&rsquo;s style. News is sorted in one batched call per feed, which cut AI calls by roughly ten to twenty times.</p></li>
+        <li class="reveal"><h3>Points can&rsquo;t be faked</h3><p>Every point is awarded on the server through locked-down database functions, so a modified app can&rsquo;t award itself points. Predictions lock at kick-off through a database rule, and settling a match is safe to run twice, so nobody is ever paid twice.</p></li>
+        <li class="reveal reveal--d1"><h3>AI only puts real numbers into words</h3><p>The quiz is written from verified facts in the database, Fit Check uses the player&rsquo;s real per-90 stats against the club&rsquo;s style, and the pre-match insight is built on a real late-goal stat before it becomes the &ldquo;matchday tomorrow&rdquo; alert. News is sorted in one batched call per feed, which cut AI calls by roughly ten to twenty times.</p></li>
         <li class="reveal reveal--d2"><h3>A second model rates players</h3><p>A Player Performance Index trained on 5,263 matches predicts the rating a stat line usually earns. It beats always guessing the average by 35% on matches it never saw.</p></li>
-        <li class="reveal reveal--d3"><h3>Native iOS where it matters</h3><p>The widget and Live Activity are written in Swift. Live Activity updates have a strict size limit, so club badges ship inside the widget instead of with each update.</p></li>
+        <li class="reveal reveal--d3"><h3>Native iOS where it matters</h3><p>The widget and Live Activity are written in Swift. Live Activity updates have a strict size limit, so club badges ship inside the widget instead of with each update. Most fixes ship over the air, without waiting for App Store review.</p></li>
         <li class="reveal"><h3>Real-world data is messy</h3><p>The score feed can lag the goal events, so alerts count goals from the events. Stalled matches are detected and closed out, and players&rsquo; legal names are mapped to the names fans know.</p></li>
+        <li class="reveal reveal--d1"><h3>Rumours have a lifecycle</h3><p>AI reads each news story for the player, both clubs and the status, from early talks to done deal to collapsed. Stale talk expires, and when a deal completes or falls through, the earlier &ldquo;Would he fit?&rdquo; card follows it, becoming the verdict on the signing or leaving the screen.</p></li>
+        <li class="reveal reveal--d2"><h3>Getting past App Review</h3><p>Apple rejected the store listing three times because the screenshots showed real club names and crests. I built a screenshot mode into the app that swaps names for three-letter codes in club colours at the data layer, and it was approved on the fourth try.</p></li>
       </ol>
     </section>
 
