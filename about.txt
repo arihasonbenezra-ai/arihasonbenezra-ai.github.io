@@ -1,6 +1,2 @@
-This favicon was generated using the following font:
-
-- Font Title: Bebas Neue
-- Font Author: undefined
-- Font Source: https://fonts.gstatic.com/s/bebasneue/v15/JTUSjIg69CK48gW7PXooxW5rygbi49c.ttf
-- Font License: undefined)
+Favicon: "AB" set in Fraunces SemiBold (Google Fonts, SIL Open Font License),
+cream #faf6ef on forest green #1f4a32, matching the site's headings and colors.
