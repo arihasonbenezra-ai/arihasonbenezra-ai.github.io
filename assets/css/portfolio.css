@@ -1,0 +1,103 @@
+/* Home, Projects and About. Case studies retain their own type and palette. */
+@font-face {
+  font-family: Satoshi;
+  src: url("/assets/fonts/Satoshi-Variable.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.portfolio {
+  --bg: #f8f8f8;
+  --ink: #111110;
+  --ink-soft: var(--ink);
+  --muted: #565653;
+  --orange: #ff5518;
+  --panel: #e9e9e7;
+  --green: var(--ink);
+  --green-hover: #333;
+  --line: #dcdcd9;
+  --sans: Satoshi, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --wrap: 1500px;
+  --gutter: 4.25%;
+  --radius: 0;
+  --shadow: none;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  font: 400 clamp(17px, 1.6vw, 20px)/1.45 var(--sans);
+  letter-spacing: -.012em;
+}
+.portfolio main { max-width: var(--wrap); margin-inline: auto; }
+.portfolio a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 0; }
+.portfolio .site-header { position: static; background: none; border: 0; backdrop-filter: none; }
+.portfolio .site-header__inner, .portfolio .nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px clamp(20px, 3.55vw, 48px);
+}
+.portfolio .site-header__inner {
+  padding: clamp(24px, 3.1vw, 48px) min(4.25%, 64px) 0;
+  font-size: clamp(16px, 1.5vw, 18px);
+  letter-spacing: -.015em;
+  line-height: 1.4;
+}
+.portfolio .brand { margin-right: auto; }
+.portfolio .brand__name { font: 900 clamp(20px, 1.8vw, 24px)/1.1 var(--sans); letter-spacing: -.04em; }
+.portfolio .nav { margin: 0; }
+.portfolio .site-header a, .portfolio .btn, .ari-copy a, .section-head a {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  font-size: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  color: inherit;
+  background: none;
+  border: none;
+  border-radius: 0;
+  transform: none;
+}
+.portfolio .site-header svg, .ari-copy svg, .section-head svg { width: .78em; height: .78em; }
+.portfolio a:not(.ari-panel):hover, .portfolio .btn {
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.portfolio .btn:focus-visible { outline-color: currentColor; }
+.portfolio .site-footer__links a { border: none; border-radius: 0; width: 44px; height: 44px; }
+.portfolio .site-footer__links a:hover { background: var(--panel); }
+.portfolio .site-footer__inner { padding-inline: min(var(--gutter), 64px); }
+
+.portfolio h1, .portfolio .next h2 {
+  font: 700 clamp(40px, 4.2vw, 56px)/1.06 var(--sans);
+  letter-spacing: -.045em;
+}
+.portfolio .about-hero, .portfolio .page-intro { padding-top: clamp(56px, 7vw, 104px); }
+.portfolio .hero__sub, .portfolio .proj__desc { font-size: inherit; }
+.portfolio .about-hero__photo, .portfolio .proj, .portfolio .next { box-shadow: none; border: none; border-radius: 0; }
+.portfolio .facts, .portfolio .proj { background: var(--panel); }
+.portfolio .proj__copy h2 { font-weight: 900; letter-spacing: -.04em; }
+.portfolio .tags { gap: 8px 18px; }
+.portfolio .tag { padding: 0; background: none; font-size: 14px; color: var(--muted); }
+.portfolio .next { grid-template-columns: 39% 1fr; align-items: start; gap: 20px 4.5%; }
+.portfolio .next h2 { grid-row: 1 / 4; padding: 0; border: none; }
+.portfolio .next::before, .portfolio .next::after { content: none; }
+.portfolio .next p { font-size: inherit; }
+.portfolio .next a { justify-self: start; outline-color: white; }
+.portfolio .next__email { grid-column: 2; justify-self: start; }
+
+@media (max-width: 759px) {
+  .portfolio { --gutter: 6%; font-size: 16px; }
+  .portfolio .site-header__inner { padding: 20px 6% 0; font-size: 14px; gap: 0 16px; }
+  .portfolio .brand__name { font-size: 18px; }
+  .portfolio .nav { order: 0; width: auto; gap: 16px; }
+  .portfolio h1, .portfolio .next h2 { font-size: clamp(32px, 8.5vw, 42px); }
+  .portfolio .next { grid-template-columns: 1fr; padding: 32px 22px; }
+  .portfolio .next h2, .portfolio .next__email { grid-area: auto; }
+  .portfolio .proj__copy .btn { width: auto; }
+}
+@media (max-width: 510px) {
+  .portfolio .nav { width: 100%; order: 1; justify-content: start; gap: 0 24px; }
+}
