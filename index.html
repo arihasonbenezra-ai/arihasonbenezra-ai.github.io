@@ -68,10 +68,10 @@
       <blockquote class="ari-quote"><p>&ldquo;Perspective is worth 80 IQ points.&rdquo;</p><cite>Alan Kay</cite></blockquote>
     </section>
 
-    <a class="ari-cue" href="/work/">
+    <p class="ari-cue">
       Explore my projects
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 2v18m-8-8 8 8 8-8"/></svg>
-    </a>
+    </p>
 
     <!-- Projects -->
     <section class="ari-projects" aria-labelledby="projects-title">
@@ -81,7 +81,7 @@
       </div>
       <div class="ari-gallery">
         <article>
-          <a class="ari-panel panel--seny" href="/work/seny/" aria-labelledby="seny-title">
+          <a id="seny" class="ari-panel panel--seny" href="/work/seny/" aria-labelledby="seny-title">
             <h3 id="seny-title">Seny</h3>
             <span class="ari-art shell" aria-hidden="true">
               <svg viewBox="174 178 847 822">
@@ -99,7 +99,7 @@
           <ul class="tags"><li class="tag">AI agent</li><li class="tag">Python</li><li class="tag">Product</li></ul>
         </article>
         <article>
-          <a class="ari-panel panel--bench" href="/work/bench/" aria-labelledby="bench-title">
+          <a id="bench" class="ari-panel panel--bench" href="/work/bench/" aria-labelledby="bench-title">
             <h3 id="bench-title">The Bench</h3>
             <svg class="ari-art pitch" viewBox="0 0 204 390" aria-hidden="true">
               <g stroke="currentColor" stroke-width="1.6" fill="none">
@@ -128,7 +128,7 @@
           <ul class="tags"><li class="tag">iOS</li><li class="tag">AI</li><li class="tag">Sports</li></ul>
         </article>
         <article>
-          <a class="ari-panel panel--ezzy" href="/work/ezzy/" aria-labelledby="ezzy-title">
+          <a id="ezzy" class="ari-panel panel--ezzy" href="/work/ezzy/" aria-labelledby="ezzy-title">
             <h3 id="ezzy-title">Ezzy</h3>
             <svg class="ari-art smile" viewBox="0 0 200 200" aria-hidden="true">
               <circle class="face" cx="100" cy="100" r="100"/>
@@ -188,14 +188,16 @@
 
     <!-- What's next -->
     <section class="wrap section" aria-labelledby="next-title">
-      <div class="next">
+      <div class="next next--compact">
         <h2 id="next-title">What I&rsquo;m exploring</h2>
         <p>Right now I&rsquo;m studying <strong>Talent Engineering</strong> and <strong>AI Enablement</strong>: how AI can make hiring, onboarding and everyday work better for the people doing it. If that&rsquo;s your world too, I&rsquo;d love to compare notes.</p>
-        <a class="btn btn--light" href="https://www.linkedin.com/in/aribenezra347/" target="_blank" rel="noopener" data-link="linkedin">
-          Let&rsquo;s talk
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-        </a>
-        <p class="next__email">or email arib@senylabs.io</p>
+        <div class="next__contact">
+          <a class="btn btn--light" href="https://www.linkedin.com/in/aribenezra347/" target="_blank" rel="noopener" data-link="linkedin">
+            Let&rsquo;s talk
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+          <p class="next__email">or email arib@senylabs.io</p>
+        </div>
       </div>
     </section>
 

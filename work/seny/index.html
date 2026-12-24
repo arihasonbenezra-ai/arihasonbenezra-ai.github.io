@@ -18,19 +18,18 @@
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://aribenezra.com/images/seny-mark-512.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+  <link rel="preload" href="/assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/home.css">
+  <link rel="stylesheet" href="/assets/css/portfolio.css">
+  <link rel="stylesheet" href="/assets/css/case-study.css">
   <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
-<body>
+<body class="portfolio case-study case-study--seny">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="site-header__inner">
       <a class="brand" href="/" aria-label="Ari Benezra, home">
-        <img class="brand__mark" src="/favicon.svg" width="32" height="32" alt="">
         <span class="brand__name">Ari Benezra</span>
       </a>
       <nav class="nav" aria-label="Primary">
@@ -38,9 +37,9 @@
         <a class="nav__link" href="/work/" aria-current="page">Projects</a>
         <a class="nav__link" href="/about/">About</a>
       </nav>
-      <a class="btn btn--primary btn--sm" href="https://www.linkedin.com/in/aribenezra347/" target="_blank" rel="noopener" data-link="linkedin">
+      <a class="contact-link" href="https://www.linkedin.com/in/aribenezra347/" target="_blank" rel="noopener" data-link="linkedin">
         Let&rsquo;s connect
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11"/></svg>
       </a>
     </div>
   </header>
@@ -49,10 +48,17 @@
 
     <!-- Intro -->
     <section class="wrap cs-intro cs-intro--seny">
-      <a class="text-link cs-back" href="/work/">
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg>
-        All projects
-      </a>
+      <nav class="cs-links" aria-label="Projects">
+        <a class="text-link cs-back" href="/work/">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg>
+          All projects
+        </a>
+        <div class="cs-switch">
+          <span aria-current="page">Seny</span>
+          <a href="/work/bench/">The Bench</a>
+          <a href="/work/ezzy/">Ezzy</a>
+        </div>
+      </nav>
       <div class="cs-title reveal">
         <img src="/images/seny-mark-132.png" width="64" height="64" alt="" class="cs-title__mark">
         <div>
@@ -79,7 +85,7 @@
       <img class="cs-shot reveal"
            src="/images/seny-home-1800.jpg"
            srcset="/images/seny-home-1000.jpg 1000w, /images/seny-home-1800.jpg 1800w"
-           sizes="(max-width: 1240px) 92vw, 1144px"
+           sizes="(max-width: 759px) 88vw, (max-width: 1500px) 92vw, 1373px"
            width="1800" height="1337"
            alt="Seny's home page: a greeting, a chat box with quick actions, a note from Seny, an upcoming Barcelona trip card, and Spanish, Nutrition and Python cards"
            fetchpriority="high" decoding="async">
@@ -131,31 +137,31 @@
       <div class="cs-gallery">
         <figure class="reveal">
           <img class="cs-shot" src="/images/seny-travel-700.jpg" srcset="/images/seny-travel-700.jpg 700w, /images/seny-travel-1100.jpg 1100w"
-               sizes="(max-width: 640px) 92vw, (max-width: 1080px) 46vw, 370px" width="1100" height="1375"
+               sizes="(max-width: 759px) 88vw, (max-width: 1500px) 30vw, 445px" width="1100" height="1375"
                alt="Seny's flight search: round trip or one way, airports, dates, cabin, travelers and a nonstop toggle" loading="lazy" decoding="async">
           <figcaption><strong>Travel.</strong> Live flight search with real times and stops, straight from the Duffel API.</figcaption>
         </figure>
         <figure class="reveal reveal--d1">
           <img class="cs-shot" src="/images/seny-spanish-700.jpg" srcset="/images/seny-spanish-700.jpg 700w, /images/seny-spanish-1100.jpg 1100w"
-               sizes="(max-width: 640px) 92vw, (max-width: 1080px) 46vw, 370px" width="1100" height="1375"
+               sizes="(max-width: 759px) 88vw, (max-width: 1500px) 30vw, 445px" width="1100" height="1375"
                alt="Seny's Spanish room: a countdown to Barcelona, streak and words due, a level progress bar, today's goal and practice options" loading="lazy" decoding="async">
           <figcaption><strong>Spanish.</strong> Spaced-repetition practice, a Barcelona phrasebook and conversation practice.</figcaption>
         </figure>
         <figure class="reveal reveal--d2">
           <img class="cs-shot" src="/images/seny-match-700.jpg" srcset="/images/seny-match-700.jpg 700w, /images/seny-match-1100.jpg 1100w"
-               sizes="(max-width: 640px) 92vw, (max-width: 1080px) 46vw, 370px" width="1100" height="1375"
+               sizes="(max-width: 759px) 88vw, (max-width: 1500px) 30vw, 445px" width="1100" height="1375"
                alt="A match sheet for Malaga 0, Barcelona 6, with goalscorers, assists and both line-ups" loading="lazy" decoding="async">
           <figcaption><strong>Match sheet.</strong> Built from the match&rsquo;s goal events and line-ups, refreshed every 45 seconds while a game is live.</figcaption>
         </figure>
         <figure class="cs-half reveal">
           <img class="cs-shot" src="/images/seny-python-900.jpg" srcset="/images/seny-python-900.jpg 900w, /images/seny-python-1500.jpg 1500w"
-               sizes="(max-width: 640px) 92vw, 560px" width="1500" height="844"
+               sizes="(max-width: 759px) 88vw, (max-width: 1500px) 46vw, 677px" width="1500" height="844"
                alt="A Seny Python lesson: the idea explained on the left, and a code editor with a Run button that runs in Seny's sandbox on the right" loading="lazy" decoding="async">
           <figcaption><strong>Python coach.</strong> Hands-on lessons with a built-in editor that runs code in Seny&rsquo;s sandbox, using everyday recruiting tasks as examples.</figcaption>
         </figure>
         <figure class="cs-half reveal reveal--d1">
           <img class="cs-shot" src="/images/seny-table-900.jpg" srcset="/images/seny-table-900.jpg 900w, /images/seny-table-1500.jpg 1500w"
-               sizes="(max-width: 640px) 92vw, 560px" width="1500" height="844"
+               sizes="(max-width: 759px) 88vw, (max-width: 1500px) 46vw, 677px" width="1500" height="844"
                alt="Seny's La Liga table with Barcelona highlighted in first place" loading="lazy" decoding="async">
           <figcaption><strong>League table.</strong> Pulled from API-Football every hour, with Bar&ccedil;a pinned to the top.</figcaption>
         </figure>
@@ -209,17 +215,32 @@
 
     <!-- Next -->
     <section class="wrap section">
-      <div class="next reveal">
+      <div class="next next--compact reveal">
         <h2>What&rsquo;s next</h2>
         <p>Seny started as my personal assistant. Soon it will shop for me too: it already finds real product prices, and buying is next. After that it becomes a working partner for <strong>Seny Labs</strong>: handling customer email, bookkeeping and product analytics for the apps I&rsquo;m building.</p>
-        <a class="btn btn--light" href="https://www.linkedin.com/in/aribenezra347/" target="_blank" rel="noopener" data-link="linkedin">
-          Ask me about it
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-        </a>
-        <p class="next__email">or email arib@senylabs.io</p>
+        <div class="next__contact">
+          <a class="btn btn--light" href="https://www.linkedin.com/in/aribenezra347/" target="_blank" rel="noopener" data-link="linkedin">
+            Ask me about it
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+          <p class="next__email">or email arib@senylabs.io</p>
+        </div>
       </div>
     </section>
 
+    <div class="wrap">
+      <nav class="cs-links" aria-label="Projects">
+        <a class="text-link cs-back" href="/work/">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4"/></svg>
+          All projects
+        </a>
+        <div class="cs-switch">
+          <span aria-current="page">Seny</span>
+          <a href="/work/bench/">The Bench</a>
+          <a href="/work/ezzy/">Ezzy</a>
+        </div>
+      </nav>
+    </div>
   </main>
 
   <footer class="site-footer">

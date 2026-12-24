@@ -7,6 +7,28 @@ document.querySelectorAll("a[data-project]").forEach((anchor) => {
   if (project) anchor.href = project.url;
 });
 
+// Keep the originating collection when moving between case studies.
+// Native links and browser Back still work without referrer or storage access.
+const backLinks = document.querySelectorAll(".cs-back");
+if (backLinks.length) {
+  const referrer = document.referrer ? new URL(document.referrer) : null;
+  const from = referrer?.origin === location.origin ? referrer.pathname : "";
+  let collection = from === "/" || from === "/work/" ? from : "";
+  try {
+    if (from.startsWith("/work/") && !collection) {
+      collection = sessionStorage.getItem("projectCollection");
+    } else {
+      sessionStorage.setItem("projectCollection", collection);
+    }
+  } catch {
+    // With storage blocked we can still recognize links from either collection.
+  }
+  if (collection === "/" || collection === "/work/") {
+    const project = location.pathname.split("/")[2];
+    backLinks.forEach((link) => { link.href = `${collection}#${project}`; });
+  }
+}
+
 /* ---------- Contact hydration ---------- */
 
 document.querySelectorAll("a[data-link='linkedin']").forEach((anchor) => {

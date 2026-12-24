@@ -1,4 +1,4 @@
-/* Shared layout and case study theme. */
+/* Shared layout and components. */
 :root {
   --bg: #faf6ef;
   --surface: #ffffff;
@@ -185,7 +185,6 @@ ul, ol { list-style: none; }
 @media (max-width: 380px) {
   .site-header .brand { gap: 6px; }
   .site-header .brand__name { font-size: 15px; }
-  .site-header .brand__mark { width: 24px; height: 24px; }
   .site-header .btn--sm { font-size: 13px; gap: 4px; }
 }
 
@@ -263,85 +262,6 @@ ul, ol { list-style: none; }
 }
 
 /* ============================================================
-   Case study pages
-   ============================================================ */
-
-.cs-intro { padding-top: clamp(24px, 4vw, 40px); padding-bottom: clamp(28px, 4vw, 40px); }
-.cs-back { margin-bottom: 26px; }
-.cs-title { display: flex; align-items: center; gap: 18px; }
-.cs-title__mark { width: 64px; height: 64px; }
-.cs-title h1 { margin-top: 4px; font: 600 clamp(42px, 5.4vw, 64px)/1 var(--serif); letter-spacing: -0.025em; }
-.cs-lede { margin-top: 22px; max-width: 40em; font-size: 18px; color: var(--ink-soft); }
-.cs-facts {
-  margin: 30px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px;
-  border-top: 1px solid var(--line); padding-top: 22px;
-}
-.cs-facts dt { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.cs-facts dd { margin: 4px 0 0; font-size: 15px; font-weight: 500; }
-
-.cs-shot { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: var(--shadow); }
-.cs-slot {
-  display: grid; place-items: center; align-content: center; gap: 14px; text-align: center;
-  aspect-ratio: 16 / 10; border-radius: var(--radius);
-  border: 1.5px dashed #d6ccbb; background: radial-gradient(circle at 50% 40%, #fffaf2, #f1e9dc);
-  color: var(--muted); font-size: 14px; font-weight: 500; padding: 20px;
-}
-.cs-slot--hero { aspect-ratio: 16 / 8; }
-.cs-slot--hero img { width: clamp(90px, 14vw, 160px); height: auto; }
-
-.cs-split { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 2fr); gap: clamp(24px, 5vw, 72px); align-items: start; }
-.cs-split .prose p { font-size: 17px; }
-
-.cs-features { margin-top: 26px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
-.cs-features li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
-.cs-features h3, .cs-points h3 { font-size: 16px; font-weight: 600; }
-.cs-features p, .cs-points p { margin-top: 6px; font-size: 14.5px; color: var(--ink-soft); }
-
-.cs-gallery { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px; }
-.cs-gallery figure { margin: 0; }
-.cs-gallery figure { grid-column: span 2; }
-.cs-gallery .cs-half { grid-column: span 3; }
-.cs-gallery figcaption { margin-top: 12px; font-size: 14px; color: var(--ink-soft); }
-.cs-gallery figcaption strong { color: var(--ink); }
-
-.cs-points { display: grid; gap: 22px; counter-reset: pt; }
-.cs-points li { position: relative; padding-left: 46px; }
-.cs-points li::before {
-  counter-increment: pt; content: counter(pt);
-  position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%;
-  display: grid; place-items: center; background: var(--green-pale); color: var(--green);
-  font-size: 13px; font-weight: 700;
-}
-
-@media (max-width: 900px) {
-  .cs-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .cs-split { grid-template-columns: 1fr; }
-  .cs-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .cs-gallery { gap: 16px; }
-}
-@media (max-width: 640px) {
-  .cs-features, .cs-gallery { grid-template-columns: 1fr; }
-  .cs-gallery figure, .cs-gallery .cs-half { grid-column: auto; }
-  .cs-slot--hero { aspect-ratio: 4 / 3; }
-}
-
-.cs-spot {
-  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px);
-  background: var(--green-pale); border-radius: 24px; padding: clamp(28px, 4vw, 48px);
-}
-.cs-spot__copy p:not(.kicker) { margin-top: 14px; font-size: 16px; color: var(--ink-soft); }
-.cs-spot__copy .h2 { margin-top: -4px; }
-.cs-steps { display: grid; gap: 14px; align-content: center; }
-.cs-steps li { display: flex; gap: 14px; background: var(--surface); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); }
-.cs-steps span {
-  flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
-  background: var(--green); color: #fff; font-size: 13px; font-weight: 700;
-}
-.cs-steps h3 { font-size: 15.5px; font-weight: 600; }
-.cs-steps p { margin-top: 3px; font-size: 14px; color: var(--ink-soft); }
-@media (max-width: 900px) { .cs-spot { grid-template-columns: 1fr; } }
-
-/* ============================================================
    Projects page
    ============================================================ */
 
@@ -375,33 +295,6 @@ ul, ol { list-style: none; }
   .proj__copy { padding: 0 6px 6px; }
 }
 
-.cs-pipe { margin-top: 30px; background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: clamp(22px, 3vw, 32px); box-shadow: var(--shadow); }
-.cs-pipe ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; counter-reset: none; }
-.cs-pipe li { position: relative; }
-.cs-pipe li span {
-  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
-  background: var(--green); color: #fff; font-size: 13px; font-weight: 700; margin-bottom: 12px;
-}
-.cs-pipe li:not(:last-child)::after {
-  content: ""; position: absolute; top: 15px; left: 42px; right: -12px; height: 1.5px; background: var(--line);
-}
-.cs-pipe h3 { font-size: 15.5px; font-weight: 600; }
-.cs-pipe p:not(.kicker) { margin-top: 4px; font-size: 14px; color: var(--ink-soft); }
-
-.cs-apis { margin-top: 22px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
-.cs-apis li { background: #f3ede2; border-radius: 14px; padding: 16px; }
-.cs-apis h3 { font-size: 14.5px; font-weight: 600; }
-.cs-apis p { margin-top: 4px; font-size: 13px; color: var(--ink-soft); line-height: 1.45; }
-
-@media (max-width: 1080px) { .cs-apis { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 900px) {
-  .cs-pipe ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .cs-pipe li::after { display: none; }
-}
-@media (max-width: 640px) {
-  .cs-pipe ol, .cs-apis { grid-template-columns: 1fr; }
-}
-
 /* ============================================================
    Phone spacing pass: more breathing room under 640px
    ============================================================ */
@@ -414,8 +307,6 @@ ul, ol { list-style: none; }
   .site-header .btn--sm { padding-inline: 8px; }
   .site-header { position: static; }
 
-  .cs-title h1 { font-size: 40px; }
-  .cs-lede { font-size: 16.5px; line-height: 1.65; }
   .hero__actions { gap: 12px; }
   .hero__actions .btn { flex: 1 1 auto; justify-content: center; }
   .section { padding-top: 60px; padding-bottom: 60px; }
@@ -431,36 +322,7 @@ ul, ol { list-style: none; }
   .about-grid { gap: 48px; }
   .facts { padding: 26px 24px; }
   .facts ul, .now { gap: 18px; }
-
-  .cs-facts { gap: 20px; }
-  .cs-features { gap: 16px; }
-  .cs-features li, .cs-apis li { padding: 22px 22px 24px; }
-  .cs-spot { padding: 30px 24px; border-radius: 20px; }
-  .cs-steps li { padding: 18px; }
-  .cs-pipe { padding: 28px 24px; border-radius: 20px; }
-  .cs-pipe ol { gap: 28px; }
-  .cs-gallery { gap: 32px; }
-  .cs-points { gap: 30px; }
 }
-
-/* Case study: a row of phone screenshots on a dark panel */
-.cs-phones { margin: 0; background: #0d100e; border-radius: 24px; padding: clamp(20px, 3vw, 36px); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 22px); box-shadow: var(--shadow); }
-.cs-phones figure { margin: 0; }
-.cs-phones img { display: block; width: 100%; height: auto; border-radius: 14px; }
-.cs-phones figcaption { margin-top: 10px; font-size: 13px; line-height: 1.45; color: #b9c2bb; }
-.cs-phones figcaption strong { color: #fff; font-weight: 600; }
-.cs-note { margin-top: 12px; font-size: 13.5px; color: var(--muted); }
-@media (max-width: 900px) {
-  .cs-phones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
-  .cs-phones::-webkit-scrollbar { display: none; }
-  .cs-phones figure { flex: 0 0 38%; scroll-snap-align: start; }
-}
-@media (max-width: 640px) {
-  .cs-phones { border-radius: 20px; padding: 22px; gap: 16px; }
-  .cs-phones figure { flex-basis: 66%; }
-}
-
-.cs-gallery--top { align-items: start; }
 
 /* Match only the corresponding poster and case study on supported browsers. */
 @media (prefers-reduced-motion: no-preference) {
